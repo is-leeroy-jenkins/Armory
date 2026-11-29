@@ -5,19 +5,49 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="145d3bc9-f9e1-42d8-8fc6-aa749a696475" name="Changes" comment="update">
-      <change afterPath="$PROJECT_DIR$/python/notebooks/gemini/audio.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python/notebooks/gemini/deep-research.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python/notebooks/gemini/embeddings.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python/notebooks/gemini/files-api.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python/notebooks/gemini/function-calling.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python/notebooks/gemini/gemma.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python/notebooks/gemini/grounding.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python/notebooks/gemini/interactions-api.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python/notebooks/gemini/json-mode.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python/notebooks/gemini/pdf-files.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python/notebooks/gemini/prompting.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python/notebooks/gemini/thinking.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/huggingface/fine-tuning.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/huggingface/llm-training.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/huggingface/llm-transformers.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/huggingface/preprocessing.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/huggingface/time-series.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/huggingface/tokenizers.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/huggingface/transformers.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/noaa/frp-modeling.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/noaa/noaa-gfs-analysis.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/noaa/solar-flare-modelling.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/File_Search_Responses.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/GPT_with_vision_for_video_understanding.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/Web_search_with_google_api_bring_your_own_browser_tool.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/embeddings.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/financial_document_analysis_with_llamaindex.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/gpt-action-gmail.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/gpt-action-google-drive.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/gpt-action-outlook.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/gpt-action-pinecone-rag.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/gpt-action-pinecone-retool-rag.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/gpt-document-summary.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/gpt-file-search-responses.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/gpt-fine-tuning-models.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/gpt-function-calling.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/gpt-google-places.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/gpt-pdf-parsing.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/gpt-pinecone-retrieval.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/gpt-prompt-engineering.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/gpt-reasoning.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/gpt-responses.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/nlp-glove-bert-tf-idf-lstm-explained.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/openai.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/structured-outputs.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python/notebooks/openai/tools.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/matplot/matplotlib.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/python/notebooks/matplot/matplotlib.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/numpy/numpy.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/python/notebooks/numpy/numpy.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/palantir/python_api.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/python/notebooks/palantir/python-osdk.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/pandas/pandas.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/python/notebooks/pandas/pandas.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/py/python.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/python/notebooks/py/python.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/pydantic/python-pydantic.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/python/notebooks/pydantic/python-pydantic.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/pytorch/python-pytorch.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/python/notebooks/pytorch/python-pytorch.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/python-tensorflow.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/python/notebooks/tensorflow/python-tensorflow.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,23 +90,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000188061386004" />
-      <entry key="MS500" value="1.2331207587866153" />
-      <entry key="S2" value="2.861739158596031" />
-      <entry key="S5" value="4.626099665236808" />
-      <entry key="S10" value="6.113782161960437" />
-      <entry key="S30" value="7.826969538727711" />
-      <entry key="S60" value="8.516228520964408" />
-      <entry key="M2" value="9.06089340127454" />
-      <entry key="M5" value="9.551363157521461" />
-      <entry key="M10" value="9.76036114762437" />
-      <entry key="M15" value="9.83655233408745" />
-      <entry key="M30" value="9.916355263701139" />
-      <entry key="H1" value="9.957741230634289" />
-      <entry key="H2" value="9.986382382408413" />
-      <entry key="H4" value="10.076886768642217" />
-      <entry key="D1" value="10.664590823292144" />
-      <entry key="W1" value="10.943408027041144" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000118536578" />
+      <entry key="S5" value="1.000910469658457" />
+      <entry key="S10" value="1.0435000225680469" />
+      <entry key="S30" value="1.7859691194069673" />
+      <entry key="S60" value="3.0318588080173656" />
+      <entry key="M2" value="4.69673771508068" />
+      <entry key="M5" value="6.784711870756307" />
+      <entry key="M10" value="8.531692719303152" />
+      <entry key="M15" value="9.919378251595381" />
+      <entry key="M30" value="12.629288024568641" />
+      <entry key="H1" value="15.575019695922531" />
+      <entry key="H2" value="19.054995888051792" />
+      <entry key="H4" value="22.427834799626183" />
+      <entry key="D1" value="27.436548019054687" />
+      <entry key="W1" value="28.756653251929958" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -98,23 +128,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8066534693811825" />
-      <entry key="MS500" value="1.1636525793439572" />
-      <entry key="S2" value="2.7963434505587696" />
-      <entry key="S5" value="4.577566528306488" />
-      <entry key="S10" value="6.078559941136837" />
-      <entry key="S30" value="7.8105000515523555" />
-      <entry key="S60" value="8.506566134833967" />
-      <entry key="M2" value="9.055240447077123" />
-      <entry key="M5" value="9.548743530377054" />
-      <entry key="M10" value="9.758968822463313" />
-      <entry key="M15" value="9.835603592626763" />
-      <entry key="M30" value="9.915870023724759" />
-      <entry key="H1" value="9.95749577201451" />
-      <entry key="H2" value="9.98625883596679" />
-      <entry key="H4" value="10.076824327673451" />
-      <entry key="D1" value="10.664579805763669" />
-      <entry key="W1" value="10.943406412436932" />
+      <entry key="MS100" value="0.07432544468767008" />
+      <entry key="MS500" value="0.5946035575013605" />
+      <entry key="S2" value="0.878126091834554" />
+      <entry key="S5" value="0.9502455193004452" />
+      <entry key="S10" value="1.017646367221785" />
+      <entry key="S30" value="1.7754615159407021" />
+      <entry key="S60" value="3.0239988125182897" />
+      <entry key="M2" value="4.690272978528154" />
+      <entry key="M5" value="6.780644127294521" />
+      <entry key="M10" value="8.529166079470832" />
+      <entry key="M15" value="9.917497754640678" />
+      <entry key="M30" value="12.62818459160357" />
+      <entry key="H1" value="15.574388566348034" />
+      <entry key="H2" value="19.054635783810852" />
+      <entry key="H4" value="22.42763349903518" />
+      <entry key="D1" value="27.43650925228962" />
+      <entry key="W1" value="28.756647518529437" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -138,27 +168,29 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "#1 on master",
+    "git-widget-placeholder": "master",
     "git.auto.fetch.suggestion.counter": "1",
-    "last_opened_file_path": "C:/Users/terry/source/repos/Armory/python/notebooks/gemini",
+    "last_opened_file_path": "C:/Users/terry/source/repos/Armory/python/notebooks/openai",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
     "run.code.analysis.last.selected.profile": "pProject Default",
-    "settings.editor.selected.configurable": "vcs.Git",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\openai" />
+      <recent name="C:\Users\terry\source\repos\Armory\python\notebooks" />
+      <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\noaa" />
       <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\gemini" />
       <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\pytorch" />
-      <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\tensorflow" />
-      <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\datascience" />
-      <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\palantir" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\terry\source\repos\Armory\static\images" />
@@ -238,15 +270,7 @@
       <workItem from="1786990545485" duration="13150000" />
       <workItem from="1789839069700" duration="1234000" />
       <workItem from="1789848283655" duration="4000" />
-      <workItem from="1795916037446" duration="9229000" />
-    </task>
-    <task id="LOCAL-00023" summary="update">
-      <option name="closed" value="true" />
-      <created>1778963330492</created>
-      <option name="number" value="00023" />
-      <option name="presentableId" value="LOCAL-00023" />
-      <option name="project" value="LOCAL" />
-      <updated>1778963330492</updated>
+      <workItem from="1795916037446" duration="13881000" />
     </task>
     <task id="LOCAL-00024" summary="update">
       <option name="closed" value="true" />
@@ -632,7 +656,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795961804490</updated>
     </task>
-    <option name="localTasksCounter" value="72" />
+    <task id="LOCAL-00072" summary="update">
+      <option name="closed" value="true" />
+      <created>1795975494725</created>
+      <option name="number" value="00072" />
+      <option name="presentableId" value="LOCAL-00072" />
+      <option name="project" value="LOCAL" />
+      <updated>1795975494725</updated>
+    </task>
+    <option name="localTasksCounter" value="73" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
