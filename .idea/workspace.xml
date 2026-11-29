@@ -4,7 +4,46 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="145d3bc9-f9e1-42d8-8fc6-aa749a696475" name="Changes" comment="update" />
+    <list default="true" id="145d3bc9-f9e1-42d8-8fc6-aa749a696475" name="Changes" comment="update">
+      <change afterPath="$PROJECT_DIR$/python/notebooks/pytorch/python-pytorch.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/autoencoder.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/basic_eager_api.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/basic_operations.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/bidirectional_rnn.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/build_an_image_dataset.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/convolutional_network.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/convolutional_network_raw.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/dcgan.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/dynamic_rnn.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/gan.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/gradient_boosted_decision_tree.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/helloworld.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/image_transformation.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/python/notebooks/tensorflow/python-tensorflow.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/kmeans.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/linear_regression.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/linear_regression_eager_api.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/load_data.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/logistic_regression.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/logistic_regression_eager_api.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/ml_introduction.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/mnist_dataset_intro.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/multigpu_basics.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/multigpu_cnn.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/nearest_neighbor.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/neural_network.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/neural_network_eager_api.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/neural_network_raw.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/random_forest.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/recurrent_network.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/save_restore_model.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/tensorboard_advanced.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/tensorboard_basic.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/tensorflow_dataset_api.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/tfrecords.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/variational_autoencoder.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/word2vec.ipynb" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -119,7 +158,7 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "#1 on master",
     "git.auto.fetch.suggestion.counter": "1",
-    "last_opened_file_path": "C:/Users/terry/source/repos/Armory/python/notebooks/datascience",
+    "last_opened_file_path": "C:/Users/terry/source/repos/Armory/python/notebooks/pytorch",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -133,11 +172,11 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\pytorch" />
+      <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\tensorflow" />
       <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\datascience" />
       <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\palantir" />
       <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\colab" />
-      <recent name="C:\Users\terry\source\repos\Armory\ml\chonky\images" />
-      <recent name="C:\Users\terry\source\repos\Armory\ml\cutey\images" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\terry\source\repos\Armory\static\images" />
@@ -217,15 +256,7 @@
       <workItem from="1786990545485" duration="13150000" />
       <workItem from="1789839069700" duration="1234000" />
       <workItem from="1789848283655" duration="4000" />
-      <workItem from="1795916037446" duration="1955000" />
-    </task>
-    <task id="LOCAL-00021" summary="update">
-      <option name="closed" value="true" />
-      <created>1778963109876</created>
-      <option name="number" value="00021" />
-      <option name="presentableId" value="LOCAL-00021" />
-      <option name="project" value="LOCAL" />
-      <updated>1778963109876</updated>
+      <workItem from="1795916037446" duration="3857000" />
     </task>
     <task id="LOCAL-00022" summary="update">
       <option name="closed" value="true" />
@@ -611,7 +642,15 @@
       <option name="project" value="LOCAL" />
       <updated>1789839287668</updated>
     </task>
-    <option name="localTasksCounter" value="70" />
+    <task id="LOCAL-00070" summary="update">
+      <option name="closed" value="true" />
+      <created>1795958150430</created>
+      <option name="number" value="00070" />
+      <option name="presentableId" value="LOCAL-00070" />
+      <option name="project" value="LOCAL" />
+      <updated>1795958150431</updated>
+    </task>
+    <option name="localTasksCounter" value="71" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
