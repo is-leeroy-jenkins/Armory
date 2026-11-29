@@ -5,7 +5,44 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="145d3bc9-f9e1-42d8-8fc6-aa749a696475" name="Changes" comment="update">
+      <change afterPath="$PROJECT_DIR$/python/notebooks/pytorch/python-pytorch.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/autoencoder.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/basic_eager_api.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/basic_operations.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/bidirectional_rnn.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/build_an_image_dataset.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/convolutional_network.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/convolutional_network_raw.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/dcgan.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/dynamic_rnn.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/gan.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/gradient_boosted_decision_tree.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/helloworld.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/image_transformation.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/python/notebooks/tensorflow/python-tensorflow.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/kmeans.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/linear_regression.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/linear_regression_eager_api.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/load_data.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/logistic_regression.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/logistic_regression_eager_api.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/ml_introduction.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/mnist_dataset_intro.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/multigpu_basics.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/multigpu_cnn.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/nearest_neighbor.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/neural_network.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/neural_network_eager_api.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/neural_network_raw.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/random_forest.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/recurrent_network.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/save_restore_model.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/tensorboard_advanced.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/tensorboard_basic.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/tensorflow_dataset_api.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/tfrecords.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/variational_autoencoder.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/python/notebooks/tensorflow/word2vec.ipynb" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,6 +61,7 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="INCOMING_COMMITS_CHECK_STRATEGY" value="FETCH" />
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -38,6 +76,65 @@
     &quot;accountId&quot;: &quot;78145f30-18cb-443d-a346-237522922b0e&quot;
   }
 }</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0" />
+      <entry key="M5" value="1.0" />
+      <entry key="M10" value="1.0" />
+      <entry key="M15" value="1.0" />
+      <entry key="M30" value="1.0" />
+      <entry key="H1" value="1.0" />
+      <entry key="H2" value="1.0" />
+      <entry key="H4" value="1.0" />
+      <entry key="D1" value="1.0" />
+      <entry key="W1" value="1.0" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.4175439597141847" />
+      <entry key="MS500" value="0.8397314929441403" />
+      <entry key="S2" value="0.9572714581952976" />
+      <entry key="S5" value="0.9826843601234214" />
+      <entry key="S10" value="0.9913043730981023" />
+      <entry key="S30" value="0.9970930153280337" />
+      <entry key="S60" value="0.9985454498058832" />
+      <entry key="M2" value="0.9992724602458948" />
+      <entry key="M5" value="0.9997089205560088" />
+      <entry key="M10" value="0.9998544496855574" />
+      <entry key="M15" value="0.9999029641030088" />
+      <entry key="M30" value="0.9999514808744516" />
+      <entry key="H1" value="0.9999757401429555" />
+      <entry key="H2" value="0.9999878699979092" />
+      <entry key="H4" value="0.9999939349805624" />
+      <entry key="D1" value="0.9999989891608726" />
+      <entry key="W1" value="0.9999998555943478" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;customColor&quot;: &quot;191401d6&quot;
 }</component>
@@ -49,34 +146,37 @@
     <option name="showLibraryContents" value="true" />
     <option name="showMembers" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Flask server.Armory.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/terry/source/repos/Armory/python/notebooks/colab&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Flask server.Armory.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "#1 on master",
+    "git.auto.fetch.suggestion.counter": "1",
+    "last_opened_file_path": "C:/Users/terry/source/repos/Armory/python/notebooks/pytorch",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "vcs.Git",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\pytorch" />
+      <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\tensorflow" />
+      <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\datascience" />
+      <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\palantir" />
       <recent name="C:\Users\terry\source\repos\Armory\python\notebooks\colab" />
-      <recent name="C:\Users\terry\source\repos\Armory\ml\chonky\images" />
-      <recent name="C:\Users\terry\source\repos\Armory\ml\cutey\images" />
-      <recent name="C:\Users\terry\source\repos\Armory\ml\foo\images" />
-      <recent name="C:\Users\terry\source\repos\Armory\ml\mappy\images" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\terry\source\repos\Armory\static\images" />
@@ -98,6 +198,8 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/app.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -120,6 +222,8 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="launchJavascriptDebuger" value="false" />
       <method v="2" />
     </configuration>
@@ -127,8 +231,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-a71380e98a7c-JavaScript-PY-252.28539.58" />
-        <option value="bundled-python-sdk-3d8931ec2368-968fe969f28a-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.28539.58" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PY-263.7307.351" />
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
       </set>
     </attachedChunks>
   </component>
@@ -149,31 +253,10 @@
       <workItem from="1779311934039" duration="46000" />
       <workItem from="1780049147251" duration="1709000" />
       <workItem from="1786970582619" duration="12741000" />
-      <workItem from="1786990545485" duration="13105000" />
-    </task>
-    <task id="LOCAL-00019" summary="update">
-      <option name="closed" value="true" />
-      <created>1778960825627</created>
-      <option name="number" value="00019" />
-      <option name="presentableId" value="LOCAL-00019" />
-      <option name="project" value="LOCAL" />
-      <updated>1778960825627</updated>
-    </task>
-    <task id="LOCAL-00020" summary="update">
-      <option name="closed" value="true" />
-      <created>1778961108739</created>
-      <option name="number" value="00020" />
-      <option name="presentableId" value="LOCAL-00020" />
-      <option name="project" value="LOCAL" />
-      <updated>1778961108739</updated>
-    </task>
-    <task id="LOCAL-00021" summary="update">
-      <option name="closed" value="true" />
-      <created>1778963109876</created>
-      <option name="number" value="00021" />
-      <option name="presentableId" value="LOCAL-00021" />
-      <option name="project" value="LOCAL" />
-      <updated>1778963109876</updated>
+      <workItem from="1786990545485" duration="13150000" />
+      <workItem from="1789839069700" duration="1234000" />
+      <workItem from="1789848283655" duration="4000" />
+      <workItem from="1795916037446" duration="3857000" />
     </task>
     <task id="LOCAL-00022" summary="update">
       <option name="closed" value="true" />
@@ -543,7 +626,31 @@
       <option name="project" value="LOCAL" />
       <updated>1787013474475</updated>
     </task>
-    <option name="localTasksCounter" value="68" />
+    <task id="LOCAL-00068" summary="update">
+      <option name="closed" value="true" />
+      <created>1787014919383</created>
+      <option name="number" value="00068" />
+      <option name="presentableId" value="LOCAL-00068" />
+      <option name="project" value="LOCAL" />
+      <updated>1787014919384</updated>
+    </task>
+    <task id="LOCAL-00069" summary="update">
+      <option name="closed" value="true" />
+      <created>1789839287667</created>
+      <option name="number" value="00069" />
+      <option name="presentableId" value="LOCAL-00069" />
+      <option name="project" value="LOCAL" />
+      <updated>1789839287668</updated>
+    </task>
+    <task id="LOCAL-00070" summary="update">
+      <option name="closed" value="true" />
+      <created>1795958150430</created>
+      <option name="number" value="00070" />
+      <option name="presentableId" value="LOCAL-00070" />
+      <option name="project" value="LOCAL" />
+      <updated>1795958150431</updated>
+    </task>
+    <option name="localTasksCounter" value="71" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
